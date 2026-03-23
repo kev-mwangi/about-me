@@ -1,0 +1,53 @@
+
+header{
+    background-color: beige;
+    text-align: center;
+    padding: 10px;
+    
+}
+
+nav ul{
+    list-style: none;
+    
+}
+nav ul li{
+display: inline-block;
+font-size: larger;
+padding: 0 15px;
+
+
+}
+.home{
+    padding: 10px;
+    background-color: azure;
+    font-size: larger;
+    font-weight: bold;
+}
+.about p{
+    font-size: larger;
+}
+
+.project-card{
+    display: grid;
+    grid-template-columns: repeat(2 1fr);
+
+}
+.project-card p{
+    font-size: larger;
+}
+.contact{
+    text-align: center;
+}
+footer{
+    text-align: center;
+    background-color: beige;
+    padding: 5px;
+}
+section{
+    max-width: 800px;
+    background-color:darkgray;
+    margin: 1rem auto;
+    padding: 2rem;
+    border-radius: 10px;
+    
+    }
